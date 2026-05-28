@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Step-by-step forma</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="form-card">
+      <div class="top-label">Interaktyvi forma</div>
+
+      <h1>Pasirink savo poreikį</h1>
+      <p class="subtitle">
+        Atsakyk į kelis trumpus klausimus. Pabaigoje galėsi išsiųsti pasirinkimus.
+      </p>
+
+      <div class="progress-wrapper" aria-label="Formos progresas">
+        <div class="progress-info">
+          <span id="stepText">1 žingsnis iš 4</span>
+          <span id="progressPercent">25%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+
+      <form id="multiStepForm">
+        <!-- 1 ŽINGSNIS -->
+        <div class="step active" data-step="1">
+          <h2>Kokios paslaugos ieškai?</h2>
+          <p class="step-description">Pasirink vieną variantą, kuris geriausiai tinka tavo situacijai.</p>
+
+          <div class="options-grid">
+            <label class="option-card">
+              <input type="radio" name="service" value="AI automatizacijos" required />
+              <span class="option-icon">🤖</span>
+              <span class="option-title">AI automatizacijos</span>
+              <span class="option-text">Procesų automatizavimas su DI įrankiais.</span>
+            </label>
+
+            <label class="option-card">
+              <input type="radio" name="service" value="Internetinė svetainė" />
+              <span class="option-icon">🌐</span>
+              <span class="option-title">Internetinė svetainė</span>
+              <span class="option-text">Modernus puslapis verslui ar projektui.</span>
+            </label>
+
+            <label class="option-card">
+              <input type="radio" name="service" value="CRM / klientų sistema" />
+              <span class="option-icon">📋</span>
+              <span class="option-title">CRM / klientų sistema</span>
+              <span class="option-text">Klientų, užklausų ir pardavimų valdymas.</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- 2 ŽINGSNIS -->
+        <div class="step" data-step="2">
+          <h2>Koks tavo tikslas?</h2>
+          <p class="step-description">Pasirink, ko labiausiai nori pasiekti.</p>
+
+          <div class="options-grid">
+            <label class="option-card">
+              <input type="radio" name="goal" value="Sutaupyti laiką" required />
+              <span class="option-icon">⏱️</span>
+              <span class="option-title">Sutaupyti laiką</span>
+              <span class="option-text">Kad mažiau darbo reikėtų atlikti rankiniu būdu.</span>
+            </label>
+
+            <label class="option-card">
+              <input type="radio" name="goal" value="Padidinti pardavimus" />
+              <span class="option-icon">📈</span>
+              <span class="option-title">Padidinti pardavimus</span>
+              <span class="option-text">Kad daugiau užklausų virstų klientais.</span>
+            </label>
+
+            <label class="option-card">
+              <input type="radio" name="goal" value="Sutvarkyti procesus" />
+              <span class="option-icon">🧩</span>
+              <span class="option-title">Sutvarkyti procesus</span>
+              <span class="option-text">Kad darbas vyktų aiškiau ir tvarkingiau.</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- 3 ŽINGSNIS -->
+        <div class="step" data-step="3">
+          <h2>Koks projekto dydis?</h2>
+          <p class="step-description">Tai padeda suprasti, kokio sprendimo reikėtų.</p>
+
+          <div class="options-grid">
+            <label class="option-card">
+              <input type="radio" name="size" value="Mažas projektas" required />
+              <span class="option-icon">🌱</span>
+              <span class="option-title">Mažas</span>
+              <span class="option-text">Vienas paprastas sprendimas arba nedidelė forma.</span>
+            </label>
+
+            <label class="option-card">
+              <input type="radio" name="size" value="Vidutinis projektas" />
+              <span class="option-icon">🚀</span>
+              <span class="option-title">Vidutinis</span>
+              <span class="option-text">Keli puslapiai, keli procesai arba keli įrankiai.</span>
+            </label>
+
+            <label class="option-card">
+              <input type="radio" name="size" value="Didelis projektas" />
+              <span class="option-icon">🏢</span>
+              <span class="option-title">Didelis</span>
+              <span class="option-text">Sistema, keli skyriai, daug integracijų.</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- 4 ŽINGSNIS -->
+        <div class="step" data-step="4">
+          <h2>Kada norėtum pradėti?</h2>
+          <p class="step-description">Paskutinis klausimas prieš išsiunčiant formą.</p>
+
+          <div class="options-grid">
+            <label class="option-card">
+              <input type="radio" name="start" value="Kuo greičiau" required />
+              <span class="option-icon">⚡</span>
+              <span class="option-title">Kuo greičiau</span>
+              <span class="option-text">Nori pradėti artimiausiu metu.</span>
+            </label>
+
+            <label class="option-card">
+              <input type="radio" name="start" value="Per 1 mėnesį" />
+              <span class="option-icon">📅</span>
+              <span class="option-title">Per 1 mėnesį</span>
+              <span class="option-text">Yra laiko ramiai pasiruošti.</span>
+            </label>
+
+            <label class="option-card">
+              <input type="radio" name="start" value="Dar tik domiuosi" />
+              <span class="option-icon">💬</span>
+              <span class="option-title">Dar tik domiuosi</span>
+              <span class="option-text">Kol kas nori suprasti galimybes.</span>
+            </label>
+          </div>
+
+          <div class="summary-box" id="summaryBox">
+            <h3>Tavo pasirinkimų santrauka</h3>
+            <ul id="summaryList"></ul>
+          </div>
+        </div>
+
+        <p class="error-message" id="errorMessage">Pasirink vieną variantą, kad galėtum tęsti.</p>
+
+        <div class="buttons">
+          <button type="button" class="btn secondary" id="prevBtn">Atgal</button>
+          <button type="button" class="btn primary" id="nextBtn">Toliau</button>
+          <button type="submit" class="btn primary" id="submitBtn">Siųsti</button>
+        </div>
+      </form>
+
+      <div class="success-message" id="successMessage">
+        <div class="success-icon">✅</div>
+        <h2>Forma sėkmingai pateikta!</h2>
+        <p>Ačiū! Tavo pasirinkimai užfiksuoti.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
